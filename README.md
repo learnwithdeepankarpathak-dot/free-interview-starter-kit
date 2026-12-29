@@ -37,7 +37,7 @@ It isn't 10, and it isn't 15. The answer is on page 3.
 
 Every question has a diagram, a short answer, the follow-up an interviewer may ask, and words you can use to reply.
 
-![Sample pages](assets/preview.png)
+![Sample pages](assets/preview.jpg)
 
 ## How to use it
 
