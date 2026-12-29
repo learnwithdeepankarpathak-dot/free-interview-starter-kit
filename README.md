@@ -46,11 +46,19 @@ Every question has a diagram, a short answer, the follow-up an interviewer may a
 3. Read the green box for the next question and what to say.
 4. Read till the last page. There's a note for you.
 
+## Want more help?
+
+The PDF is free and complete on its own. If you'd like to go further, tap a card to message us.
+
+<p align="center">
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20came%20from%20the%20free%20Interview%20Starter%20Kit%20on%20GitHub%20and%20want%20to%20book%20a%201%3A1%20session."><img src="assets/session-card.png" alt="Book a 1:1 session with Deepankar Sir on WhatsApp" width="48%"></a>
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20came%20from%20the%20free%20Interview%20Starter%20Kit%20on%20GitHub%20and%20want%20to%20know%20about%20your%20interview%20kits."><img src="assets/kits-card.png" alt="Ask about our interview kits on WhatsApp" width="48%"></a>
+</p>
+
 ## Stay connected
 
 - **Instagram:** [@datawithdeepankar](https://www.instagram.com/datawithdeepankar/)
 - **YouTube:** [Deepankar Pathak](https://www.youtube.com/@deepankarpathak983)
-- **Have a question?** [Message us on WhatsApp](https://wa.me/919079622142?text=Hi%20Deepankar%20Sir%2C%20I%20downloaded%20the%20free%20Interview%20Starter%20Kit%20from%20GitHub%20and%20have%20a%20question.)
 
 If this helped you, star the repo and share it with one friend who is preparing.
 
